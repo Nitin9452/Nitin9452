@@ -1,17 +1,27 @@
 <div align="center">
 
-# 👋 Hey, I'm Nitin
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 
-### 🎬 Video Editor · 💻 Frontend Developer · 🎨 Creative Mind
+# Hey, I'm Nitin 👋
 
-**I turn ideas into visuals and interfaces.**
-
-I enjoy creating **engaging videos**, building **clean & interactive websites**,
-and experimenting with technology to bring creative ideas to life.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer+%F0%9F%92%BB;Video+Editor+%F0%9F%8E%AC;Creative+Problem+Solver+%F0%9F%8E%A8;Building+%7C+Editing+%7C+Creating+%F0%9F%9A%80" />
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Nitin9452)
+<img src="https://komarev.com/ghpvc/?username=Nitin9452&label=Profile%20Views&color=0e75b6&style=flat" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🎬 + 💻
+
+### **I turn ideas into visuals & interfaces.**
+
+I'm a **Frontend Developer & Video Editor** who loves combining
+**code, creativity and storytelling** to build things that look good and feel great.
 
 </div>
 
@@ -19,86 +29,152 @@ and experimenting with technology to bring creative ideas to life.
 
 ## 🧑‍💻 About Me
 
-```text
-🎬 Video Editor
-💻 Frontend Developer
-🎨 Creative & Detail-Oriented
-🚀 Always Building & Learning
+```js
+const nitin = {
+    role: ["Frontend Developer", "Video Editor"],
+    focus: ["Web Development", "Creative Editing", "UI/UX"],
+    mindset: "Always learning. Always creating.",
+    currentlyBuilding: "Cool stuff 🚀",
+    motto: "Code it. Edit it. Create it."
+};
 ```
 
-I like working where **creativity meets technology**.
+<img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-Whether it's editing a video frame-by-frame or building a website from scratch,
-I'm obsessed with making the final result feel **clean, smooth and intentional.**
+### 🚀 What I Do
 
----
+* 💻 Build modern & responsive websites
+* 🎨 Create clean and engaging interfaces
+* 🎬 Edit videos & create visual stories
+* ⚡ Experiment with new technologies
+* 🧠 Learn by building real projects
+* 🔥 Turn ideas into something people can experience
 
-## ⚡ What I Do
-
-| 🎬 Video Editing     | 💻 Frontend Development |
-| :------------------- | :---------------------- |
-| Short-form content   | Responsive websites     |
-| Cinematic edits      | Modern UI               |
-| Motion & transitions | Interactive experiences |
-| Storytelling         | Clean & reusable code   |
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tools & Technologies
-
-### 💻 Development
-
-`HTML` · `CSS` · `JavaScript` · `React` · `Git` · `GitHub`
-
-### 🎬 Creative
-
-`Video Editing` · `Motion Graphics` · `Visual Storytelling`
-
----
-
-## 🚀 What I'm Working On
-
-* 💻 Building modern frontend projects
-* 🎬 Creating better video edits
-* 🎨 Improving my UI/UX skills
-* 🌱 Learning something new every day
-* ⚡ Turning ideas into real projects
-
----
-
-## 📌 Featured Work
-
-> 🚧 **More projects coming soon...**
-
-I'm constantly experimenting, building and improving —
-so this section will keep evolving.
-
----
-
-## 📊 GitHub
+# 💻 Tech Stack
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nitin9452&show_icons=true&hide_border=true&theme=transparent" />
+### 🌐 Frontend
 
-<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nitin9452&hide_border=true&theme=transparent" />
+### ⚙️ Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+
+### 🎬 Creative
+
+<img src="https://skillicons.dev/icons?i=ae,pr&theme=dark" />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in **creative projects, collaborations and new ideas.**
-
-If you're building something cool, let's create something even better together.
+# 🎬 Creative Side
 
 <div align="center">
 
-### **Code. Create. Edit. Repeat. 🚀**
+<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="400">
 
-⭐ Thanks for visiting my profile!
+### **Frames → Motion → Story**
+
+I enjoy transforming raw footage into content that feels
+**smooth, engaging and purposeful.**
+
+</div>
+
+---
+
+# 🚀 What I'm Building
+
+<div align="center">
+
+|    💻 Development    |     🎬 Creative     |
+| :------------------: | :-----------------: |
+|    Modern Web Apps   |    Video Editing    |
+|    Interactive UI    |   Motion Graphics   |
+|  Responsive Designs  | Visual Storytelling |
+| Creative Experiments |   Content Creation  |
+
+</div>
+
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nitin9452&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin9452&layout=compact&hide_border=true&theme=tokyonight" />
+
+</div>
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Nitin9452&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+# 🐍 My Contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+# 🎯 Currently
+
+<div align="center">
+
+```text
+████████████████████████████████████████  100%
+
+Learning       ███████████████████░░  90%
+Building       ████████████████████  100%
+Editing        ██████████████████░░  85%
+Experimenting  █████████████████░░░  80%
+```
+
+</div>
+
+---
+
+# 🌐 Find Me
+
+<div align="center">
+
+<a href="https://github.com/Nitin9452">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500">
+
+### 💭 *"Great things are built one line, one frame, and one idea at a time."*
+
+<br>
+
+**Thanks for visiting! ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
 </div>
