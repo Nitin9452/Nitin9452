@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-
-# Hey, I'm Nitin 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer+%F0%9F%92%BB;Video+Editor+%F0%9F%8E%AC;Creative+Problem+Solver+%F0%9F%8E%A8;Building+%7C+Editing+%7C+Creating+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Nitin+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;Video+Editor+%F0%9F%8E%AC;I+build.+I+edit.+I+create.+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Nitin9452&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=Nitin9452&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -16,12 +12,14 @@
 
 <div align="center">
 
-## 🎬 + 💻
+# 💻 Frontend Developer × 🎬 Video Editor
 
-### **I turn ideas into visuals & interfaces.**
+### **Where code meets creativity.**
 
-I'm a **Frontend Developer & Video Editor** who loves combining
-**code, creativity and storytelling** to build things that look good and feel great.
+I build **modern web experiences** and create **engaging visual content**.
+
+I'm interested in clean UI, smooth interactions, creative editing,
+and turning ideas into things people can actually experience.
 
 </div>
 
@@ -29,152 +27,200 @@ I'm a **Frontend Developer & Video Editor** who loves combining
 
 ## 🧑‍💻 About Me
 
-```js
-const nitin = {
-    role: ["Frontend Developer", "Video Editor"],
-    focus: ["Web Development", "Creative Editing", "UI/UX"],
-    mindset: "Always learning. Always creating.",
-    currentlyBuilding: "Cool stuff 🚀",
-    motto: "Code it. Edit it. Create it."
-};
-```
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-<img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-### 🚀 What I Do
-
-* 💻 Build modern & responsive websites
-* 🎨 Create clean and engaging interfaces
-* 🎬 Edit videos & create visual stories
-* ⚡ Experiment with new technologies
-* 🧠 Learn by building real projects
-* 🔥 Turn ideas into something people can experience
+* 💻 Frontend Developer
+* 🎬 Video Editor
+* 🎨 Creative problem solver
+* 🌱 Constantly learning & experimenting
+* 🚀 Building projects that I'm proud of
+* ⚡ I enjoy both **writing code and creating visuals**
 
 <br clear="right"/>
 
 ---
 
-# 💻 Tech Stack
+# 🛠️ Tech Stack
 
 <div align="center">
 
 ### 🌐 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite&perline=6" />
+</a>
 
-### ⚙️ Tools
+### 🔧 Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&perline=5" />
+</a>
 
 ### 🎬 Creative
 
-<img src="https://skillicons.dev/icons?i=ae,pr&theme=dark" />
-
-</div>
-
----
-
-# 🎬 Creative Side
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="400">
-
-### **Frames → Motion → Story**
-
-I enjoy transforming raw footage into content that feels
-**smooth, engaging and purposeful.**
-
-</div>
-
----
-
-# 🚀 What I'm Building
-
-<div align="center">
-
-|    💻 Development    |     🎬 Creative     |
-| :------------------: | :-----------------: |
-|    Modern Web Apps   |    Video Editing    |
-|    Interactive UI    |   Motion Graphics   |
-|  Responsive Designs  | Visual Storytelling |
-| Creative Experiments |   Content Creation  |
-
-</div>
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nitin9452&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin9452&layout=compact&hide_border=true&theme=tokyonight" />
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Nitin9452&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 My Contributions
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-# 🎯 Currently
-
-<div align="center">
-
-```text
-████████████████████████████████████████  100%
-
-Learning       ███████████████████░░  90%
-Building       ████████████████████  100%
-Editing        ██████████████████░░  85%
-Experimenting  █████████████████░░░  80%
-```
-
-</div>
-
----
-
-# 🌐 Find Me
-
-<div align="center">
-
-<a href="https://github.com/Nitin9452">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=ae,pr,ps&perline=3" />
 </a>
 
 </div>
 
 ---
 
+# 🎬 The Creative Side
+
 <div align="center">
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500">
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="450" alt="Creative animation"/>
 
-### 💭 *"Great things are built one line, one frame, and one idea at a time."*
+### **Cut. Edit. Animate. Repeat.**
+
+I love turning raw footage into something that feels
+**clean, engaging and worth watching.**
+
+</div>
+
+---
+
+# 🚀 What I'm Into
+
+<table>
+<tr>
+<td width="50%">
+
+### 💻 Development
+
+* Responsive websites
+* Modern UI
+* Interactive experiences
+* Frontend animations
+* Clean code
+* Creative web experiments
+
+</td>
+
+<td width="50%">
+
+### 🎬 Editing
+
+* Video editing
+* Motion graphics
+* Transitions
+* Short-form content
+* Visual storytelling
+* Creative experiments
+
+</td>
+</tr>
+</table>
+
+---
+
+# 📈 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/Nitin9452">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nitin9452&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Nitin's GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin9452&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Nitin's Top Languages"/>
+
+</a>
+
+</div>
+
+---
+
+# 🔥 Contribution Streak
+
+<div align="center">
+
+<a href="https://github.com/Nitin9452">
+
+<img src="https://streak-stats.demolab.com/?user=Nitin9452&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak"/>
+
+</a>
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+# 📌 Featured Projects
+
+<div align="center">
+
+### 🚧 Currently Building
+
+**More projects coming soon...**
 
 <br>
 
-**Thanks for visiting! ⭐**
+<a href="https://github.com/Nitin9452?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20MY%20REPOSITORIES-58A6FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</div>
+
+---
+
+# 🎯 2026 Goals
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║   💻 Build better frontend projects         ║
+║   🎬 Become a better video editor           ║
+║   🎨 Improve UI/UX & motion                 ║
+║   🚀 Ship more projects                     ║
+║   🌱 Learn something new every day          ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Nitin9452">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- Add your socials below -->
+
+<!--
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_INSTAGRAM_URL">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+-->
+
+</div>
+
+---
+
+<div align="center">
+
+## ✨ Code. Create. Edit. Repeat.
+
+### Thanks for stopping by! 👋
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:58A6FF,100:7C3AED"/>
 
 </div>
